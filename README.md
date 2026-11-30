@@ -14,8 +14,11 @@ EVK 使用 Vector 采集日志，通过区域 Kafka 汇聚到 Elasticsearch，�
 
 ## 专业认证
 
-- **[CKA · Certified Kubernetes Administrator](https://www.credly.com/badges/fba8be5b-f1ee-40c3-b2a9-7bc7a3cafb98/public_url)**（Kubernetes 认证管理员）
-- **[RHCE · Red Hat Certified Engineer](https://www.credly.com/badges/b6825040-0e0e-4a1f-ac57-481dcd7ea4d9/public_url)**（红帽认证工程师）
+<p>
+  <a href="https://www.credly.com/badges/fba8be5b-f1ee-40c3-b2a9-7bc7a3cafb98/public_url"><img src="https://images.credly.com/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="144" alt="CKA · Certified Kubernetes Administrator，查看个人认证记录"></a>
+  &nbsp;
+  <a href="https://www.credly.com/badges/b6825040-0e0e-4a1f-ac57-481dcd7ea4d9/public_url"><img src="https://images.credly.com/images/bea533f4-c585-4240-9b7f-3d20c4fdb489/blob" width="144" alt="RHCE · Red Hat Certified Engineer in Ansible，查看个人认证记录"></a>
+</p>
 
 ## AI 辅助工程实践
 
