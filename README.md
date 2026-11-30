@@ -13,7 +13,7 @@
 
 例如，同一条 HTTP 504 日志被重复投递，告警应该只计一次；两个 Kafka 区域恰好出现同一分区和位点，两条日志又都应该保留。公开作品里的回放测试覆盖了这两种情况，可以检查实际写入的文档和最终的告警计数。[查看回放测试](https://github.com/huangzw9527/evk-sre-lab/blob/main/tests/test_lab.py)
 
-我大约在 **2024 年 5 月**首次付费订阅 ChatGPT，目前使用的订阅等级是 **ChatGPT Pro**。
+我于 **2025 年 3 月**订阅了 **ChatGPT Pro**，目前使用的仍是 Pro 套餐。
 
 ## 代表项目 · EVK 日志平台
 
