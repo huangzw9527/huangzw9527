@@ -4,8 +4,8 @@
 
 ## 专业认证
 
-- **CKA · Certified Kubernetes Administrator**（Kubernetes 认证管理员）
-- **RHCE · Red Hat Certified Engineer**（红帽认证工程师）
+- **[CKA · Certified Kubernetes Administrator](https://www.credly.com/badges/fba8be5b-f1ee-40c3-b2a9-7bc7a3cafb98/public_url)**（Kubernetes 认证管理员）
+- **[RHCE · Red Hat Certified Engineer](https://www.credly.com/badges/b6825040-0e0e-4a1f-ac57-481dcd7ea4d9/public_url)**（红帽认证工程师）
 
 ## 代表项目 · EVK 日志平台
 
