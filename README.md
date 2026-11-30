@@ -11,8 +11,6 @@
 
 我近期的大部分项目都使用 OpenAI Codex 协作完成。在 EVK 里，我先把值班时遇到的问题写成验收条件，再和 Codex 一起实现 Python 控制台、调整 Vector 配置、编写回归测试。
 
-例如，同一条 HTTP 504 日志被重复投递，告警应该只计一次；两个 Kafka 区域恰好出现同一分区和位点，两条日志又都应该保留。公开作品里的回放测试覆盖了这两种情况，可以检查实际写入的文档和最终的告警计数。[查看回放测试](https://github.com/huangzw9527/evk-sre-lab/blob/main/tests/test_lab.py)
-
 我于 **2025 年 3 月**订阅了 **ChatGPT Pro**，目前使用的仍是 Pro 套餐。
 
 ## 代表项目 · EVK 日志平台
