@@ -24,8 +24,3 @@ EVK 使用 Vector 采集日志，通过区域 Kafka 汇聚到 Elasticsearch，�
   <strong>RHCE · Red Hat Certified Engineer</strong>（红帽认证工程师）</a>
 </p>
 
-## AI 辅助工程实践
-
-我近期的大部分项目都使用 OpenAI Codex 协作完成。在 EVK 里，我先把值班时遇到的问题写成验收条件，再和 Codex 一起实现 Python 控制台、调整 Vector 配置、编写回归测试。
-
-我于 **2025 年 3 月**订阅了 **ChatGPT Pro**，目前使用的仍是 Pro 套餐。
